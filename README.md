@@ -59,6 +59,14 @@ public/assets/
 
 ## Cara Menjalankan
 
+### Kalau baru clone dari GitHub
+
+Folder `vendor/` tidak ikut di-commit. Jalankan sekali:
+
+```bash
+composer install
+```
+
 ### 1. Cara cepat (bawaan CodeIgniter)
 
 ```bash
