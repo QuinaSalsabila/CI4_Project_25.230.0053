@@ -35,10 +35,11 @@
                 <h3 class="card-title">Data Mahasiswa</h3>
             </div>
             <div class="card-body">
+                <div class="table-responsive">
                 <table class="table table-bordered">
                     <tbody>
                         <tr>
-                            <th style="width: 200px">Nama Lengkap</th>
+                            <th>Nama Lengkap</th>
                             <td><?= esc($mhs['nama']) ?></td>
                         </tr>
                         <tr>
@@ -59,11 +60,11 @@
                         </tr>
                         <tr>
                             <th>Perguruan Tinggi</th>
-                            <td><?= esc($mhs['kampus']) ?></td>
+                            <td class="text-break"><?= esc($mhs['kampus']) ?></td>
                         </tr>
                         <tr>
                             <th>Email</th>
-                            <td><?= esc($mhs['email']) ?></td>
+                            <td class="text-break"><?= esc($mhs['email']) ?></td>
                         </tr>
                         <tr>
                             <th>Alamat</th>
@@ -71,6 +72,7 @@
                         </tr>
                     </tbody>
                 </table>
+                </div>
 
                 <a href="<?= base_url('dashboard') ?>" class="btn btn-default">
                     <i class="fas fa-arrow-left mr-1"></i> Kembali ke Dashboard
